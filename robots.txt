@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://christiancaviedes.github.io/11163-nw-69th-place-parkland/sitemap.xml
